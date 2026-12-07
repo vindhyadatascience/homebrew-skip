@@ -1,15 +1,15 @@
 # Vindhya Data Science build of the Skip CLI (skiptools/skip cask structure, macOS only).
-# The binary is built from https://github.com/vindhyadatascience/skipstone at tag
-# "#{version}" (AGPL-3.0; that tag is the corresponding source). It replaces the
+# The binary is built from the skipstone/ folder of https://github.com/vindhyadatascience/skip
+# (release "#{version}"; Apache-2.0 with the Runtime Library Exception, as upstream). It replaces the
 # skiptools/skip cask: uninstall that first (`brew uninstall --cask skip`).
 cask "skip" do
-  version "1.9.20-vds.1"
-  sha256 "e98383bbe5eaf52e18fcc2930c31f0354f13e1f0f069fba1cab5ee4f6a771809"
+  version "1.9.24-vds.1"
+  sha256 "c250fc7b3557106ac010155c5985ba665c84fe7b8eb57ee25f5a49a951cd8ce8"
 
-  url "https://github.com/vindhyadatascience/skipstone/releases/download/#{version}/skip-macos.zip"
+  url "https://github.com/vindhyadatascience/skip/releases/download/#{version}/skip-macos.zip"
   name "Skip (VDS build)"
   desc "Tool for creating and building universal swift apps (Vindhya Data Science build)"
-  homepage "https://github.com/vindhyadatascience/skipstone"
+  homepage "https://github.com/vindhyadatascience/skip"
 
   depends_on formula: "swiftly"
   depends_on formula: "openjdk"
