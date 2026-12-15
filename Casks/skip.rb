@@ -3,8 +3,8 @@
 # (release "#{version}"; Apache-2.0 with the Runtime Library Exception, as upstream). It replaces the
 # skiptools/skip cask: uninstall that first (`brew uninstall --cask skip`).
 cask "skip" do
-  version "1.9.24-vds.1"
-  sha256 "c250fc7b3557106ac010155c5985ba665c84fe7b8eb57ee25f5a49a951cd8ce8"
+  version "1.9.26-vds.1"
+  sha256 "0fcc88c3afd92d21b608f1431fdcf50554f997d8afcbb5374fe7adab1fc1dfee"
 
   url "https://github.com/vindhyadatascience/skip/releases/download/#{version}/skip-macos.zip"
   name "Skip (VDS build)"
